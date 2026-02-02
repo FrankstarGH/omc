@@ -1,0 +1,7 @@
+{
+  "name": "SkyWay Travels & Tours",
+  "description": "A premium, professional travel agency website for SkyWay Travels & Tours, featuring AI-powered travel planning, flight bookings, and tour packages.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
